@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="dbmodel_datamodeler" id="9ABA3111-C466-1DD6-C9DF-F223C5DCCFEE" version="3.5">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:44:06 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>9ABA3111-C466-1DD6-C9DF-F223C5DCCFEE</designId>
+</OSDM_Design>

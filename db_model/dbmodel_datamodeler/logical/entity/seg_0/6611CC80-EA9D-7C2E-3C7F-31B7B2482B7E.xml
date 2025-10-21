@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6611CC80-EA9D-7C2E-3C7F-31B7B2482B7E" name="todo_list">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:53:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="0851D1F5-C504-FE5A-0BA6-1CBDEF8D78D2">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:53:50 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="title" id="6D9A8A7A-5157-7167-CCEE-B977B519A6B5">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:54:02 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="description" id="9DB0EF76-55D1-F08F-D83C-F88E295AF683">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:54:35 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id1" id="1B3769DC-69D3-2512-440A-5C72D0370CB2">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:56:09 UTC</createdTime>
+<generatorID>3C7B0EC8-6D60-519F-1E64-E6FDC13779E6</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<referedAttribute>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6DE256AA-D3AC-B686-1549-2D285F59A2AE" name="todo_ PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 11:53:58 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0851D1F5-C504-FE5A-0BA6-1CBDEF8D78D2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
