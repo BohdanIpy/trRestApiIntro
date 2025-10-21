@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5B1B982F-3E28-7C03-F171-059F17C7CA40" name="employee">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>382AA870-DE16-6551-E59A-7AADBEFAF755</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="406C8369-B0B4-6AAF-8F2A-98E870E4B147">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="name" id="6648633E-492D-A6E5-3E5A-CC432A087711">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>0FE0840B-93C5-AE69-9BB2-6B170C74D2FB</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="username" id="08C5A09D-8E12-2FA3-70BE-6DD91506384C">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>70B9D949-03B1-52A8-D315-3D3B32DA8D5F</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="password_hash" id="3FBDC62B-72BD-EDEC-B828-E38122C11BE7">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>EF035E8C-7A4A-AB3A-7CEB-8939CE545E47</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="employee_id" id="827DB17D-CB3C-F237-442A-1D04657CAC8D">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>F554C6EA-78E4-AAAE-FAB4-0C351EB3B8EC</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D6A40FE-4854-8478-184C-78A4D5FF654F" referredColumn="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+</associations>
+</Column>
+<Column name="role_id" id="6A047020-A4CB-3652-9855-F588415FC668">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>18F31606-E43A-0008-7C3B-64B29F2918CB</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C3B9E52-5459-3583-D47E-60F76AA4025E" referredColumn="6601CEC5-18F8-FF4B-73C0-5A6FC77A4F37"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F49F8CFA-D824-84AF-72BF-FA687188A50B" name="employee_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>F53C6545-4F55-667C-EC0C-02D1F5B2E462</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21D1BB56-D87B-7164-50DE-BF04A95ECBB4" name="employee_username_UN">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>D28A1D9A-24A5-D8B0-0294-E2E8D711FC95</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08C5A09D-8E12-2FA3-70BE-6DD91506384C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9873F70-3F84-0800-66B6-164CF5232AA0" name="employee_employee_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>9B623225-6795-DADB-B74A-3531091D438C</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="827DB17D-CB3C-F237-442A-1D04657CAC8D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0D68CDF6-6BE2-F95B-16BD-C7AC984D3B1D" name="employee_role_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>2E4F5B73-77BA-C05C-DF12-953618B41F68</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6A047020-A4CB-3652-9855-F588415FC668"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

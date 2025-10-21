@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="382AA870-DE16-6551-E59A-7AADBEFAF755" name="users">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="382AA870-DE16-6551-E59A-7AADBEFAF755" name="employee">
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 11:47:35 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
@@ -65,6 +65,35 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255 BYTE</dataTypeSize>
 <ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="boss_id" id="F554C6EA-78E4-AAAE-FAB4-0C351EB3B8EC">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:11:20 UTC</createdTime>
+<generatorID>9B623225-6795-DADB-B74A-3531091D438C</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="role_id" id="18F31606-E43A-0008-7C3B-64B29F2918CB">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:23:20 UTC</createdTime>
+<generatorID>2E4F5B73-77BA-C05C-DF12-953618B41F68</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<referedAttribute>9266D3C9-C1D3-57EB-90FD-B0C69ACE60F9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="778FF459-A18A-AFFF-B5A5-41ED322B7426" name="logs">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>3C7391EB-9E72-E9BE-25AF-B3038BE9A144</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="B2D60986-0977-BA87-F7EC-5722D8C67357">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>89804D28-1E27-2212-75DB-874F0682B4F6</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT057</logicalDatatype>
+<dataTypeSize>36</dataTypeSize>
+<ownDataTypeParameters>36,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="log_level" id="6B3531D5-C13E-5F47-0FC1-1CCC64D9D79A">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>BC79A043-8C4F-A75A-0BCE-BDF446C19FD7</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT018</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="message" id="1E6EE0C5-38CE-0EA9-D9E8-F18D18C98D28">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>DB54B765-AE75-B986-BE27-B3F4363A5618</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="time" id="A6829E42-48AD-1679-0952-30CC71BF81C1">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>FB9DDB3B-BDE6-8682-CFBF-116D85798C57</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0360B0A6-C69C-B252-8682-2B60E77E8C4C" name="logs_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>ECAE3F30-479E-48BB-DADA-7404A6D7E7CE</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2D60986-0977-BA87-F7EC-5722D8C67357"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

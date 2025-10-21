@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A281CB35-BC4C-ABEA-52CA-B446F57CBB2B" name="workers_of_departament">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="departament_id" id="75D8CAEA-F0D7-730E-6F01-5553BDF3127F">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="774F03A8-71AA-6665-D18C-31931A864835" referredColumn="02CFD283-338C-4BF5-6005-3641FF826C97"/>
+</associations>
+</Column>
+<Column name="employee_id" id="C5550D0B-70B3-7FC4-E50A-5559FCC320CA">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4176C506-06DF-4246-FFB9-8ACD925D5652" referredColumn="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B822148E-DC85-F46E-FB5E-8801E53634B2" name="workers_of_departament_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="75D8CAEA-F0D7-730E-6F01-5553BDF3127F"/>
+<colUsage columnID="C5550D0B-70B3-7FC4-E50A-5559FCC320CA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DC81ECAA-BEB7-110F-815E-BA919BF70D09" name="workers_of_departament_departament_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>558AA12F-BB42-B7CC-9D71-A9407D81EE2A</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="75D8CAEA-F0D7-730E-6F01-5553BDF3127F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="11005C61-1C27-9EB5-49F2-07D5EE6735A6" name="workers_of_departament_employee_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>558AA12F-BB42-B7CC-9D71-A9407D81EE2A</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5550D0B-70B3-7FC4-E50A-5559FCC320CA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

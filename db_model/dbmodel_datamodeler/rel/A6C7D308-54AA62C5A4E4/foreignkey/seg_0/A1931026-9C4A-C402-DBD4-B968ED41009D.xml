@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A1931026-9C4A-C402-DBD4-B968ED41009D" containerWithKeyObject="04989E1B-0D49-11D9-FA39-044AFD42157D" localFKIndex="1725F1FB-B83E-FFF3-03A0-CF487926D973" name="todo_item_todo_list_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>B10D85CC-9F1D-2CA2-2D16-D6AB7D96D5FB</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<referredTableLongName>todo_list</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1B1F39F8-FE49-14D2-BFEE-BB8DB90882D1</referredTableID>
+<keyObject>42059404-8D72-B089-C798-8F6377E84047</keyObject>
+<referredKeyID>42059404-8D72-B089-C798-8F6377E84047</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

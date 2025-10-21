@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D472657E-FFED-7480-5A77-2A8EB101A690" name="role">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:20:03 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="9266D3C9-C1D3-57EB-90FD-B0C69ACE60F9">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:21:27 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="name" id="AB80247A-C5AC-1863-831A-7786F93A3B57">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:21:38 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="access_level" id="9466503B-1EA3-0794-1B4C-098B39B00AAD">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:22:03 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT018</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="69896832-B902-48BB-19B5-CF8DDC6B3AAF" name="role PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:21:37 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9266D3C9-C1D3-57EB-90FD-B0C69ACE60F9</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="6E3066C3-D879-2706-3A3F-CBFB6FBEFE69" name="unique_name">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:41:52 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<newElementsIDs>AB80247A-C5AC-1863-831A-7786F93A3B57</newElementsIDs>
+<usedAttributes>
+<attributeRef>AB80247A-C5AC-1863-831A-7786F93A3B57</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="3FD86B17-0F42-574D-745D-930D73B5C0B5" name="unique_access_level">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:42:06 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<newElementsIDs>9466503B-1EA3-0794-1B4C-098B39B00AAD</newElementsIDs>
+<usedAttributes>
+<attributeRef>9466503B-1EA3-0794-1B4C-098B39B00AAD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

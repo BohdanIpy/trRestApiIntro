@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A9C7D8CA-9DB0-4B1E-0C84-2741CAAD3848" name="departament">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>35A5DE8E-E641-99BF-F225-A994DFF80931</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="02CFD283-338C-4BF5-6005-3641FF826C97">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>85CABF8C-E4D6-AD69-4C7E-C0BB6B759660</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="name" id="C9BEC0CA-C149-CF07-E3CE-93C5EFBEAA7A">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>0F56DDBF-F791-0585-966C-691498FC9F02</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="employee_id" id="1A44A020-0889-F4FE-B70C-79F054D658C1">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>C5A1A311-A4ED-B291-A60B-80CD63A154F7</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F22EA55-BA3C-519F-ABED-52C0B97759F5" referredColumn="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BC3F933B-4238-77B0-0BA9-FF9D56CCC970" name="departament_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>3C044359-E818-EBDE-D506-F0DE77ACD8B0</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02CFD283-338C-4BF5-6005-3641FF826C97"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C591418-3303-627A-9624-ABEFF467F4E0" name="departament_name_UN">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>8F30AD22-818C-C40F-F33F-7916A4132319</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C9BEC0CA-C149-CF07-E3CE-93C5EFBEAA7A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ED658B47-AA67-C1E0-1338-6B042CF869AC" name="departament__IDX">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>4B1B3677-9D9D-AF36-5E01-B8A03CDAAF5B</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="1A44A020-0889-F4FE-B70C-79F054D658C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8410CC22-CC77-CC75-2B89-E3998B40B8B2" name="departament_employee_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>4B1B3677-9D9D-AF36-5E01-B8A03CDAAF5B</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1A44A020-0889-F4FE-B70C-79F054D658C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

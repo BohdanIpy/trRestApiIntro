@@ -1,20 +1,19 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="list_todo_items_" directorySegmentName="seg_0" id="4AC6E501-35AE-AF57-E693-9ED03AB3E93D">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="assigned_employee" directorySegmentName="seg_0" id="C1265E31-B07F-3DFD-FFFE-B34C7A84FA70">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 12:08:36 UTC</createdTime>
+<createdTime>2025-10-21 17:38:51 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <engineerTo>
 <item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
 </engineerTo>
-<sourcePk>6DE256AA-D3AC-B686-1549-2D285F59A2AE</sourcePk>
-<targetPk>42935093-8BEF-A044-0FA8-B64E9CC54CD1</targetPk>
+<sourcePk>F53C6545-4F55-667C-EC0C-02D1F5B2E462</sourcePk>
 <identifying>false</identifying>
 <optionalSource>true</optionalSource>
-<optionalTarget>false</optionalTarget>
+<optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
-<sourceEntity>6611CC80-EA9D-7C2E-3C7F-31B7B2482B7E</sourceEntity>
+<sourceEntity>382AA870-DE16-6551-E59A-7AADBEFAF755</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>
 <targetEntity>1FA7774E-AF02-CBE0-AA77-E953915E0D7D</targetEntity>
 <transferable>true</transferable>
-<deleteRule>CASCADE</deleteRule>
+<deleteRule>NO ACTION</deleteRule>
 </Relation>

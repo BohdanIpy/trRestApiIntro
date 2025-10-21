@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="list_todo_items" directorySegmentName="seg_0" id="B10D85CC-9F1D-2CA2-2D16-D6AB7D96D5FB">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:04:19 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<sourcePk>6DE256AA-D3AC-B686-1549-2D285F59A2AE</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6611CC80-EA9D-7C2E-3C7F-31B7B2482B7E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1FA7774E-AF02-CBE0-AA77-E953915E0D7D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

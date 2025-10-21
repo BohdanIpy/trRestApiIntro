@@ -54,18 +54,29 @@
 <dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id1" id="1B3769DC-69D3-2512-440A-5C72D0370CB2">
+<Attribute name="status" id="EED0BA88-57D6-473C-00CD-80E290CB7196">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 11:56:09 UTC</createdTime>
-<generatorID>3C7B0EC8-6D60-519F-1E64-E6FDC13779E6</generatorID>
+<createdTime>2025-10-21 17:24:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <engineerTo>
 <item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
 </engineerTo>
-<referedAttribute>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="deadline" id="FFFB14D2-E455-45B9-F56A-53C850138D6F">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:33:51 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -80,6 +91,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>0851D1F5-C504-FE5A-0BA6-1CBDEF8D78D2</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A334F3F7-5F92-0D5B-AB47-CB26A5C89436" name="unique_title_name">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:43:53 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<newElementsIDs>6D9A8A7A-5157-7167-CCEE-B977B519A6B5</newElementsIDs>
+<usedAttributes>
+<attributeRef>6D9A8A7A-5157-7167-CCEE-B977B519A6B5</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

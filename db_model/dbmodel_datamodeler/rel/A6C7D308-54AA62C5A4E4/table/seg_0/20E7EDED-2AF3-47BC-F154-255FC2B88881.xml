@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="20E7EDED-2AF3-47BC-F154-255FC2B88881" name="departament_task">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="departament_id" id="A3B76859-96A4-D3B0-6BEB-6749E467D625">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ECA78B0E-A211-445C-137C-3E5237B50D34" referredColumn="02CFD283-338C-4BF5-6005-3641FF826C97"/>
+</associations>
+</Column>
+<Column name="todo_list_id" id="2CD57398-4C83-BF5B-646A-83B44B5FDD12">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4A9B4904-72D8-5CFA-733E-9DBC6539FACD" referredColumn="E3BCC64B-F962-311E-E8D2-8884C76CAD29"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FAEC5DC3-CEE5-51CC-195A-B53D1AFF07E7" name="departament_task_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3B76859-96A4-D3B0-6BEB-6749E467D625"/>
+<colUsage columnID="2CD57398-4C83-BF5B-646A-83B44B5FDD12"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ADDE6F3F-94D6-7191-3250-22CA299DA2DC" name="departament_task_departament_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>717D4C59-00A2-9F6B-2E57-AEBAF34AC8C2</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3B76859-96A4-D3B0-6BEB-6749E467D625"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C0F07569-53A7-D59A-EA6C-F8FCDEABBA52" name="departament_task_todo_list_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<generatorID>717D4C59-00A2-9F6B-2E57-AEBAF34AC8C2</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2CD57398-4C83-BF5B-646A-83B44B5FDD12"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

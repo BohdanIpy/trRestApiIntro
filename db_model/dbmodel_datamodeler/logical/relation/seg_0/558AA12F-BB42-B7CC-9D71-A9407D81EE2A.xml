@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="workers_of_departament" directorySegmentName="seg_0" id="558AA12F-BB42-B7CC-9D71-A9407D81EE2A">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-21 17:16:55 UTC</createdTime>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>35A5DE8E-E641-99BF-F225-A994DFF80931</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>382AA870-DE16-6551-E59A-7AADBEFAF755</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
