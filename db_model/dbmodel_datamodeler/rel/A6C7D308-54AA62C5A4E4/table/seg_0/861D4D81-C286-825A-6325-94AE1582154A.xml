@@ -1,0 +1,57 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="861D4D81-C286-825A-6325-94AE1582154A" name="company">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>78EC6545-ED40-99A3-81EF-DC04DB6154D1</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="F3DBC282-6ABF-1013-61DC-7CF56E21F176">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>DD468281-FA2A-8564-075B-B09EACE2ED84</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="name" id="E2276679-6339-205F-CE28-53B8DB615BB2">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>7E7A429C-A975-4083-B8F9-29D59975F64D</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="19124BF7-F210-DCA4-174B-786CFD61737D" name="company_PK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>FD766FD8-CD37-2BD1-54C0-30F1E52ACA94</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3DBC282-6ABF-1013-61DC-7CF56E21F176"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="005538BD-29E7-EEAF-37D1-5791A3F8A0D3" name="company_name_UN">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>3BA5702A-2E7C-B56A-5D11-01185EA69E00</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2276679-6339-205F-CE28-53B8DB615BB2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

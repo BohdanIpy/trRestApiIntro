@@ -79,14 +79,29 @@
 <logicalDatatype>LOGDT046</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="creator_id" id="2B69A060-EBC7-DE7E-48A1-DC5E370FFA80">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:04:18 UTC</createdTime>
+<generatorID>55206351-B8FB-2BBB-C30E-30425318DC59</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<referedAttribute>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="6DE256AA-D3AC-B686-1549-2D285F59A2AE" name="todo_ PK">
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 11:53:58 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
@@ -97,8 +112,9 @@
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 17:43:53 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <newElementsIDs>6D9A8A7A-5157-7167-CCEE-B977B519A6B5</newElementsIDs>
 <usedAttributes>

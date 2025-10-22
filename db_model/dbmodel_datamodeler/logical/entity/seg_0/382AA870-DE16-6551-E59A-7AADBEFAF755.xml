@@ -101,8 +101,9 @@
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 11:48:18 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
@@ -113,8 +114,9 @@
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 11:50:26 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <newElementsIDs>70B9D949-03B1-52A8-D315-3D3B32DA8D5F</newElementsIDs>
 <usedAttributes>

@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="04989E1B-0D49-11D9-FA39-044AFD42157D" name="todo_item">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DB493313-58D3-F2C7-9BCA-4E1FF2BF61A0" name="todo_item">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>1FA7774E-AF02-CBE0-AA77-E953915E0D7D</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="id" id="1A99C3B2-8701-EC81-6769-268126754FBE">
+<Column name="id" id="073E7B1B-6D5D-94BB-0438-237F21AF655F">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>2ECCCA82-1225-38E5-0560-9707D6FDBCAC</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -19,9 +19,9 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="title" id="46008E4B-AB11-6670-F6F2-4EBF135978CF">
+<Column name="title" id="70507B76-21DE-A0C1-14F1-6EB520954033">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>D15943C1-DABE-CFF9-EBE5-1229563E709E</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -31,9 +31,9 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="description" id="C9933C11-11B0-2B03-8DCF-476D4AA42848">
+<Column name="description" id="2D97C793-D9A6-108A-02F9-89CD685F88D4">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>4BACBE96-ED4D-6AE0-9481-27BC8BB123CC</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
@@ -44,9 +44,9 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="done" id="639814CD-21A3-C8ED-5C2E-6DF784E3B2EA">
+<Column name="done" id="C5F33603-C90F-3158-880A-8B3D69B379D0">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>27D8A33F-5B58-2F0F-62E1-DC773C74E7E9</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -56,9 +56,9 @@
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="todo_list_id" id="29AE0BFE-A8A8-2E98-78C0-BFE433B48913">
+<Column name="todo_list_id" id="F7E446A4-1500-833C-C1FA-04B455802B20">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>A7537646-38A0-DA41-06B0-9C35EA21B8E3</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -68,12 +68,12 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="A1931026-9C4A-C402-DBD4-B968ED41009D" referredColumn="E3BCC64B-F962-311E-E8D2-8884C76CAD29"/>
+<colAssociation fkAssociation="7E15FE22-A52C-018A-F72D-0B90600D1FFF" referredColumn="11289382-4EBB-7B87-EE16-28646A0CA081"/>
 </associations>
 </Column>
-<Column name="deadline" id="FDBC548A-E551-70A3-51CA-6C2306B380F8">
+<Column name="deadline" id="2B94A755-2538-C033-837A-30B70D408CE8">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>08C8E17E-F4B1-1240-9F22-35E37534EAF7</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -82,9 +82,9 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="optional" id="F4034444-5469-174F-BD91-00231AA9D7E8">
+<Column name="optional" id="27C2A0C5-0647-A59D-C3BA-6C1C49B72577">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>15155FC5-ACF7-73D2-ED85-758B0185601E</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -94,9 +94,9 @@
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="employee_id" id="6A84CCD3-4D9A-FF40-C4BD-ED9FC15E43F0">
+<Column name="employee_id" id="3D4D3084-A7B8-5F57-07CA-5EA9B3AE523F">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>6508C580-BE67-BB6E-CC20-E7CDF84D3354</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
@@ -107,54 +107,54 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="A89CA346-76D1-A4B9-7E2D-9E9C7B0BC250" referredColumn="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+<colAssociation fkAssociation="7BB31487-9AD6-00A2-8855-6A6F9C48A5BC" referredColumn="4D4E2FE0-64F2-EA55-9BA3-0018C7ED73C0"/>
 </associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="E5C670BD-F370-FE8C-3B14-353ACCB7581B" name="todo_item_PK">
+<ind_PK_UK id="2AAA58DF-B218-7075-5B9B-FE056A7A17F6" name="todo_item_PK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>42935093-8BEF-A044-0FA8-B64E9CC54CD1</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="1A99C3B2-8701-EC81-6769-268126754FBE"/>
+<colUsage columnID="073E7B1B-6D5D-94BB-0438-237F21AF655F"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="91DDBB26-E68B-AF72-F7CD-A716DB4F8A2F" name="todo_item_title_UN">
+<ind_PK_UK id="69B9C6D6-5119-D4C9-9B32-6A4B736A3EFD" name="todo_item_title_UN">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>C9BBD887-3374-212C-A544-FAA6DADCC401</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Unique Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="46008E4B-AB11-6670-F6F2-4EBF135978CF"/>
+<colUsage columnID="70507B76-21DE-A0C1-14F1-6EB520954033"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="B83D4DB7-9E2C-C007-76CE-0F59AA1318C5" name="todo_item_employee_FK">
+<ind_PK_UK id="CF38B704-4DB0-9EA6-FB4D-C88E9B873F70" name="todo_item_employee_FK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>C1265E31-B07F-3DFD-FFFE-B34C7A84FA70</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="6A84CCD3-4D9A-FF40-C4BD-ED9FC15E43F0"/>
+<colUsage columnID="3D4D3084-A7B8-5F57-07CA-5EA9B3AE523F"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="1725F1FB-B83E-FFF3-03A0-CF487926D973" name="todo_item_todo_list_FK">
+<ind_PK_UK id="8673385B-43B5-E11D-F826-EF34758A4C86" name="todo_item_todo_list_FK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>B10D85CC-9F1D-2CA2-2D16-D6AB7D96D5FB</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="29AE0BFE-A8A8-2E98-78C0-BFE433B48913"/>
+<colUsage columnID="F7E446A4-1500-833C-C1FA-04B455802B20"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

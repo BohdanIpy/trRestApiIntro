@@ -16,22 +16,13 @@ func InitRoutes(h *hnd.Handler) *gin.Engine {
 
 	api := router.Group("/api")
 	{
-		lists := api.Group("/lists")
-		{
-			lists.POST("/", h.CreateList)
-			lists.GET("/", h.GetLists)
-			lists.GET("/:id", h.GetListById)
-			lists.DELETE("/:id", h.DeleteList)
-			lists.PATCH("/:id", h.PatchList)
-			items := lists.Group(":id/items")
-			{
-				items.POST("/", h.CreateItem)
-				items.GET("/", h.GetItems)
-				items.GET("/:item_id", h.GetItemById)
-				items.DELETE("/:item_id", h.DeleteItem)
-				items.PATCH("/:item_id", h.PatchItem)
-			}
-		}
+		companies := api.Group("/companies")
+		companies.GET("/", h.GetCompanies)
+		companies.GET("/:id", h.GetCompanyById)
+		companies.GET("/find/:company_name", h.GetCompanyByName)
+		companies.POST("/", h.CreateCompany)
+		companies.DELETE("/:id", h.RemoveCompany)
+
 	}
 	return router
 }

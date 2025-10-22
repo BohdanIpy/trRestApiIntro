@@ -1,116 +1,105 @@
--- Converted for PostgreSQL 16+
--- Original source: Oracle SQL Developer Data Modeler 24.3.1
--- Author: converted by BohdanIpy
+-- Converted from Oracle SQL Developer Data Modeler to PostgreSQL
+-- Date: 2025-10-22
 
--- (1) Roles
+-- (1)
+CREATE TABLE company (
+                         id SERIAL PRIMARY KEY,
+                         name VARCHAR(255) NOT NULL UNIQUE
+);
+
+-- (2)
+CREATE TABLE employee (
+                          id SERIAL PRIMARY KEY,
+                          name VARCHAR(255) NOT NULL,
+                          username VARCHAR(255) NOT NULL UNIQUE,
+                          password_hash VARCHAR(255) NOT NULL,
+                          manager_id INTEGER,
+                          role_id INTEGER NOT NULL
+);
+
+-- (3)
 CREATE TABLE role (
                       id SERIAL PRIMARY KEY,
                       name VARCHAR(255) NOT NULL UNIQUE,
                       access_level SMALLINT NOT NULL UNIQUE
 );
 
--- (2) Employees
-CREATE TABLE employee (
-                          id SERIAL PRIMARY KEY,
-                          name VARCHAR(255) NOT NULL,
-                          username VARCHAR(255) NOT NULL UNIQUE,
-                          password_hash TEXT NOT NULL,
-                          boss_id INTEGER,
-                          role_id INTEGER NOT NULL,
-                          CONSTRAINT employee_boss_fk FOREIGN KEY (boss_id)
-                              REFERENCES employee(id)
-                              ON DELETE SET NULL,
-                          CONSTRAINT employee_role_fk FOREIGN KEY (role_id)
-                              REFERENCES role(id)
-                              ON DELETE SET NULL
-);
-
--- (3) Company with CEO
-CREATE TABLE company (
-                         id SERIAL PRIMARY KEY,
-                         name VARCHAR(255) NOT NULL UNIQUE,
-                         ceo_id INTEGER NOT NULL
-);
-ALTER TABLE company ADD CONSTRAINT company_employee_fk FOREIGN KEY (ceo_id) REFERENCES employee(id);
-
--- (4) departament with the responsible
+-- (4)
 CREATE TABLE departament (
                              id SERIAL PRIMARY KEY,
                              name VARCHAR(255) NOT NULL UNIQUE,
                              chief_id INTEGER NOT NULL,
-                             CONSTRAINT departament_employee_fk FOREIGN KEY (chief_id)
-                                 REFERENCES employee(id)
+                             company_id INTEGER NOT NULL,
+                             UNIQUE (chief_id)
 );
 
--- (5) todo_list
+-- (5) join table
+CREATE TABLE employee_of_departament (
+                                         id SERIAL PRIMARY KEY,
+                                         departament_id INTEGER NOT NULL,
+                                         employee_id INTEGER NOT NULL
+);
+
+-- (6)
 CREATE TABLE todo_list (
                            id SERIAL PRIMARY KEY,
                            title VARCHAR(255) NOT NULL UNIQUE,
-                           description TEXT,
-                           status BOOLEAN NOT NULL DEFAULT FALSE,
-                           deadline TIMESTAMPTZ NOT NULL
+                           description VARCHAR(255),
+                           status SMALLINT NOT NULL,
+                           deadline TIMESTAMPTZ NOT NULL,
+                           employee_id INTEGER NOT NULL
 );
 
--- (6) todo_item
+-- (7)
 CREATE TABLE todo_item (
                            id SERIAL PRIMARY KEY,
                            title VARCHAR(255) NOT NULL UNIQUE,
-                           description TEXT,
-                           done BOOLEAN NOT NULL DEFAULT FALSE,
+                           description VARCHAR(255),
+                           done BOOLEAN NOT NULL,
                            todo_list_id INTEGER NOT NULL,
                            deadline TIMESTAMPTZ NOT NULL,
-                           optional BOOLEAN NOT NULL DEFAULT FALSE,
-                           employee_id INTEGER,
-                           CONSTRAINT todo_item_todo_list_fk FOREIGN KEY (todo_list_id)
-                               REFERENCES todo_list(id)
-                               ON DELETE CASCADE,
-                           CONSTRAINT todo_item_employee_fk FOREIGN KEY (employee_id)
-                               REFERENCES employee(id)
-                               ON DELETE SET NULL
+                           optional BOOLEAN NOT NULL,
+                           employee_id INTEGER
 );
--- (7) join table
+
+-- (8) join table
 CREATE TABLE departament_task (
-                                  id UUID PRIMARY KEY,
+                                  id SERIAL PRIMARY KEY,
                                   departament_id INTEGER NOT NULL,
-                                  todo_list_id INTEGER NOT NULL,
-                                  CONSTRAINT departament_task_departament_fk FOREIGN KEY (departament_id)
-                                      REFERENCES departament(id)
-                                      ON DELETE CASCADE,
-                                  CONSTRAINT departament_task_todo_list_fk FOREIGN KEY (todo_list_id)
-                                      REFERENCES todo_list(id)
-                                      ON DELETE CASCADE
+                                  todo_list_id INTEGER NOT NULL
 );
 
--- (8) join table between employee and todo_list
-CREATE TABLE employee_task (
-                               id UUID PRIMARY KEY,
-                               employee_id INTEGER NOT NULL,
-                               todo_list_id INTEGER NOT NULL,
-                               CONSTRAINT employee_task_employee_fk FOREIGN KEY (employee_id)
-                                   REFERENCES employee(id)
-                                   ON DELETE CASCADE,
-                               CONSTRAINT employee_task_todo_list_fk FOREIGN KEY (todo_list_id)
-                                   REFERENCES todo_list(id)
-                                   ON DELETE CASCADE
+-- (9)
+CREATE TABLE log (
+                     id UUID PRIMARY KEY,
+                     log_level SMALLINT NOT NULL,
+                     message VARCHAR(255) NOT NULL,
+                     time TIMESTAMPTZ NOT NULL
 );
 
--- (9) join table
-CREATE TABLE workers_of_departament (
-                                        id UUID PRIMARY KEY,
-                                        departament_id INTEGER NOT NULL,
-                                        employee_id INTEGER NOT NULL,
-                                        CONSTRAINT workers_of_departament_departament_fk FOREIGN KEY (departament_id)
-                                            REFERENCES departament(id)
-                                            ON DELETE CASCADE,
-                                        CONSTRAINT workers_of_departament_employee_fk FOREIGN KEY (employee_id)
-                                            REFERENCES employee(id)
-                                            ON DELETE CASCADE
-);
+-- ========================
+-- FOREIGN KEYS
+-- ========================
 
--- (10) logs
-CREATE TABLE logs (
-                      id UUID PRIMARY KEY,
-                      log_level SMALLINT NOT NULL,
-                      message VARCHAR(255) NOT NULL,
-                      time TIMESTAMPTZ NOT NULL DEFAULT now()
-);
+ALTER TABLE employee
+    ADD CONSTRAINT fk_employee_manager FOREIGN KEY (manager_id) REFERENCES employee (id),
+    ADD CONSTRAINT fk_employee_role FOREIGN KEY (role_id) REFERENCES role (id);
+
+ALTER TABLE departament
+    ADD CONSTRAINT fk_departament_company FOREIGN KEY (company_id) REFERENCES company (id),
+    ADD CONSTRAINT fk_departament_chief FOREIGN KEY (chief_id) REFERENCES employee (id);
+
+ALTER TABLE employee_of_departament
+    ADD CONSTRAINT fk_emp_dep_departament FOREIGN KEY (departament_id) REFERENCES departament (id),
+    ADD CONSTRAINT fk_emp_dep_employee FOREIGN KEY (employee_id) REFERENCES employee (id);
+
+ALTER TABLE todo_list
+    ADD CONSTRAINT fk_todo_list_employee FOREIGN KEY (employee_id) REFERENCES employee (id);
+
+ALTER TABLE todo_item
+    ADD CONSTRAINT fk_todo_item_employee FOREIGN KEY (employee_id) REFERENCES employee (id),
+    ADD CONSTRAINT fk_todo_item_todo_list FOREIGN KEY (todo_list_id) REFERENCES todo_list (id);
+
+ALTER TABLE departament_task
+    ADD CONSTRAINT fk_dep_task_departament FOREIGN KEY (departament_id) REFERENCES departament (id),
+    ADD CONSTRAINT fk_dep_task_todo_list FOREIGN KEY (todo_list_id) REFERENCES todo_list (id);

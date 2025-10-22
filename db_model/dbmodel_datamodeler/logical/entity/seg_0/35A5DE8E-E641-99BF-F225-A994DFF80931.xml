@@ -51,14 +51,29 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="company_id" id="9EAF94FD-BF3C-50CF-F429-C10E40223163">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 17:42:36 UTC</createdTime>
+<generatorID>7C9E24F7-147A-7630-1E90-16EE7D0D8E0F</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<engineerTo>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+</engineerTo>
+<referedAttribute>DD468281-FA2A-8564-075B-B09EACE2ED84</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="3C044359-E818-EBDE-D506-F0DE77ACD8B0" name="departament PK">
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 17:16:07 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
@@ -69,8 +84,9 @@
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 17:42:47 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <newElementsIDs>0F56DDBF-F791-0585-966C-691498FC9F02</newElementsIDs>
 <usedAttributes>

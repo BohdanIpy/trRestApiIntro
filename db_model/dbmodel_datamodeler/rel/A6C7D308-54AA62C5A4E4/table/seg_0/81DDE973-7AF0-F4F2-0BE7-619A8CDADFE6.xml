@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A9C7D8CA-9DB0-4B1E-0C84-2741CAAD3848" name="departament">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="81DDE973-7AF0-F4F2-0BE7-619A8CDADFE6" name="departament">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>35A5DE8E-E641-99BF-F225-A994DFF80931</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="id" id="02CFD283-338C-4BF5-6005-3641FF826C97">
+<Column name="id" id="63F92083-2EE7-3961-3C62-6B69AA934F6E">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>85CABF8C-E4D6-AD69-4C7E-C0BB6B759660</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -19,18 +19,18 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="name" id="C9BEC0CA-C149-CF07-E3CE-93C5EFBEAA7A">
+<Column name="name" id="B29A2E1B-9D22-02E5-E9B5-19316318591B">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>0F56DDBF-F791-0585-966C-691498FC9F02</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="employee_id" id="1A44A020-0889-F4FE-B70C-79F054D658C1">
+<Column name="employee_id" id="45013F16-02D1-4AFC-47B7-7995FA637723">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>C5A1A311-A4ED-B291-A60B-80CD63A154F7</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -40,54 +40,80 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="2F22EA55-BA3C-519F-ABED-52C0B97759F5" referredColumn="406C8369-B0B4-6AAF-8F2A-98E870E4B147"/>
+<colAssociation fkAssociation="0879FB6D-9211-81E9-47FC-5869F3616243" referredColumn="4D4E2FE0-64F2-EA55-9BA3-0018C7ED73C0"/>
+</associations>
+</Column>
+<Column name="company_id" id="2178CA41-111A-7235-D084-53EB03B7354E">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>9EAF94FD-BF3C-50CF-F429-C10E40223163</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9285591B-B07A-066F-A1C5-070A9929353C" referredColumn="F3DBC282-6ABF-1013-61DC-7CF56E21F176"/>
 </associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="BC3F933B-4238-77B0-0BA9-FF9D56CCC970" name="departament_PK">
+<ind_PK_UK id="6BBE9348-41A0-DB22-19BA-44AA22568C89" name="departament_PK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>3C044359-E818-EBDE-D506-F0DE77ACD8B0</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="02CFD283-338C-4BF5-6005-3641FF826C97"/>
+<colUsage columnID="63F92083-2EE7-3961-3C62-6B69AA934F6E"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="1C591418-3303-627A-9624-ABEFF467F4E0" name="departament_name_UN">
+<ind_PK_UK id="1477A998-E4DC-5358-8680-3A541A2D5301" name="departament_name_UN">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>8F30AD22-818C-C40F-F33F-7916A4132319</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Unique Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="C9BEC0CA-C149-CF07-E3CE-93C5EFBEAA7A"/>
+<colUsage columnID="B29A2E1B-9D22-02E5-E9B5-19316318591B"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="ED658B47-AA67-C1E0-1338-6B042CF869AC" name="departament__IDX">
+<ind_PK_UK id="4845B75C-9D74-7073-9607-EBDB29B8CB92" name="departament__IDX">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Unique Plain Index</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <relationGeneratorID>4B1B3677-9D9D-AF36-5E01-B8A03CDAAF5B</relationGeneratorID>
 <indexColumnUsage>
-<colUsage columnID="1A44A020-0889-F4FE-B70C-79F054D658C1"/>
+<colUsage columnID="45013F16-02D1-4AFC-47B7-7995FA637723"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="8410CC22-CC77-CC75-2B89-E3998B40B8B2" name="departament_employee_FK">
+<ind_PK_UK id="2254AA65-2DD7-46B1-E8EC-49A6AB1DACEC" name="departament_employee_FK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <generatorID>4B1B3677-9D9D-AF36-5E01-B8A03CDAAF5B</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="1A44A020-0889-F4FE-B70C-79F054D658C1"/>
+<colUsage columnID="45013F16-02D1-4AFC-47B7-7995FA637723"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2E9C94C0-91C3-E4FF-6D0A-A37CE6690715" name="departament_company_FK">
+<createdBy>geth</createdBy>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>7C9E24F7-147A-7630-1E90-16EE7D0D8E0F</generatorID>
+<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2178CA41-111A-7235-D084-53EB03B7354E"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

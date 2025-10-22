@@ -37,28 +37,15 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ceo_id" id="81F40684-0B70-4A90-4DA7-916EB59E4E2F">
-<createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:13:38 UTC</createdTime>
-<generatorID>E5E28E62-1900-29FE-51C4-C7C2222C30B8</generatorID>
-<ownerDesignName>dbmodel_datamodeler</ownerDesignName>
-<engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
-</engineerTo>
-<referedAttribute>E43B9C3D-0015-C49E-3544-C9FF1D30DDF5</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="FD766FD8-CD37-2BD1-54C0-30F1E52ACA94" name="company PK">
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 17:08:40 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
@@ -69,8 +56,9 @@
 <createdBy>geth</createdBy>
 <createdTime>2025-10-21 17:40:49 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="true"/>
+<item key="A6C7D308-CE64-4F60-EA14-54AA62C5A4E4" value="false"/>
 </engineerTo>
 <newElementsIDs>7E7A429C-A975-4083-B8F9-29D59975F64D</newElementsIDs>
 <usedAttributes>

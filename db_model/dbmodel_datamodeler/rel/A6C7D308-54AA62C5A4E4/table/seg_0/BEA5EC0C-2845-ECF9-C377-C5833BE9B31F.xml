@@ -1,15 +1,15 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="20E7EDED-2AF3-47BC-F154-255FC2B88881" name="departament_task">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BEA5EC0C-2845-ECF9-C377-C5833BE9B31F" name="employee_of_departament">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="departament_id" id="A3B76859-96A4-D3B0-6BEB-6749E467D625">
+<Column name="departament_id" id="0A141427-36B3-9BA6-BC5A-D91CC58DE1BC">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -18,12 +18,12 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="ECA78B0E-A211-445C-137C-3E5237B50D34" referredColumn="02CFD283-338C-4BF5-6005-3641FF826C97"/>
+<colAssociation fkAssociation="7B1C314C-E1C7-ABCC-BFF9-D4A09F164AE2" referredColumn="63F92083-2EE7-3961-3C62-6B69AA934F6E"/>
 </associations>
 </Column>
-<Column name="todo_list_id" id="2CD57398-4C83-BF5B-646A-83B44B5FDD12">
+<Column name="employee_id" id="3B403C7A-4108-546C-8103-8F023B08C73D">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -32,43 +32,43 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="4A9B4904-72D8-5CFA-733E-9DBC6539FACD" referredColumn="E3BCC64B-F962-311E-E8D2-8884C76CAD29"/>
+<colAssociation fkAssociation="A5BCDAEF-823F-BCBB-99CF-F36E4E6690DA" referredColumn="4D4E2FE0-64F2-EA55-9BA3-0018C7ED73C0"/>
 </associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="FAEC5DC3-CEE5-51CC-195A-B53D1AFF07E7" name="departament_task_PK">
+<ind_PK_UK id="F813FC0C-8C96-C718-4C24-C7A0BC06441F" name="employee_of_departament_PK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="A3B76859-96A4-D3B0-6BEB-6749E467D625"/>
-<colUsage columnID="2CD57398-4C83-BF5B-646A-83B44B5FDD12"/>
+<colUsage columnID="0A141427-36B3-9BA6-BC5A-D91CC58DE1BC"/>
+<colUsage columnID="3B403C7A-4108-546C-8103-8F023B08C73D"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="ADDE6F3F-94D6-7191-3250-22CA299DA2DC" name="departament_task_departament_FK">
+<ind_PK_UK id="DA2B934A-8F63-CBFE-9546-E9D967BF03A7" name="employee_of_departament_departament_FK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
-<generatorID>717D4C59-00A2-9F6B-2E57-AEBAF34AC8C2</generatorID>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>558AA12F-BB42-B7CC-9D71-A9407D81EE2A</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="A3B76859-96A4-D3B0-6BEB-6749E467D625"/>
+<colUsage columnID="0A141427-36B3-9BA6-BC5A-D91CC58DE1BC"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="C0F07569-53A7-D59A-EA6C-F8FCDEABBA52" name="departament_task_todo_list_FK">
+<ind_PK_UK id="2FA6F00C-EA7E-2596-82CF-CD629E370CFF" name="employee_of_departament_employee_FK">
 <createdBy>geth</createdBy>
-<createdTime>2025-10-21 17:54:34 UTC</createdTime>
-<generatorID>717D4C59-00A2-9F6B-2E57-AEBAF34AC8C2</generatorID>
+<createdTime>2025-10-22 18:06:11 UTC</createdTime>
+<generatorID>558AA12F-BB42-B7CC-9D71-A9407D81EE2A</generatorID>
 <ownerDesignName>dbmodel_datamodeler</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="2CD57398-4C83-BF5B-646A-83B44B5FDD12"/>
+<colUsage columnID="3B403C7A-4108-546C-8103-8F023B08C73D"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
