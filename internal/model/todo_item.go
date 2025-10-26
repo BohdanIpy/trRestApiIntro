@@ -8,7 +8,7 @@ type TodoItem struct {
 	Description        string    `json:"description" gorm:"type:text"`
 	Done               bool      `json:"done" gorm:"type:boolean;not null;default:false"`
 	ListID             int       `json:"list_id" gorm:"not null"`
-	TodoList           TodoList  `json:"_" gorm:"foreignKey:ListID;references:ID;constraint:OnUpdate:CASCADE,OnDelete:CASCADE"`
+	TodoList           TodoList  `json:"-" gorm:"foreignKey:ListID;references:ID;constraint:OnUpdate:CASCADE,OnDelete:CASCADE"`
 	Deadline           time.Time `json:"deadline" gorm:"not null"`
 	Optional           bool      `json:"optional" gorm:"type:boolean;not null;default:false"`
 	AssignedEmployeeID int       `json:"assigned_employee_id" gorm:"not null"`
